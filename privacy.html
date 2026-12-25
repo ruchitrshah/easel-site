@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Easel Privacy Policy</title>
+<link rel="icon" href="favicon.png">
+<style>@font-face{font-family:TG;src:url(tg-medium.ttf) format("truetype");font-display:swap}
+:root{color-scheme:light dark;--bg:#FFFFFF;--ink:#161615;--ink2:#55554F;--tick:#C2C2BA;--sheet:url(cloth-light.png)}
+@media (prefers-color-scheme:dark){:root{--bg:#1A1A19;--ink:#F2F3ED;--ink2:#B1B1AA;--tick:#4B4B47;--sheet:url(cloth-dark.png)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink2);font:16px/25px TG,-apple-system,system-ui,sans-serif;letter-spacing:.1px;-webkit-font-smoothing:antialiased}
+main{max-width:480px;margin:0 auto;padding:56px 24px 64px}
+.cloth{width:85px;height:85px;margin:0 auto 40px;position:relative}
+.cloth i{position:absolute;inset:0;background:var(--sheet) 0 0/800% 400%}
+h1,h2{color:var(--ink);font-weight:500;font-size:16px;line-height:25px;margin:0}
+h1{margin-bottom:16px}h2{margin:32px 0 4px}
+p{margin:0 0 16px}
+a{color:var(--ink);text-underline-offset:3px;transition:opacity 160ms ease}
+a:active{opacity:.6}
+@media (hover:hover){a:hover{opacity:.7}}
+footer{border-top:1px solid var(--tick);margin-top:32px;padding-top:16px}
+footer p{margin-bottom:8px}
+main>*{animation:arrive 360ms cubic-bezier(.23,1,.32,1) both;animation-delay:calc(120ms + var(--i,0)*60ms)}
+@keyframes arrive{from{opacity:0;transform:translateY(8px)}}
+@media (prefers-reduced-motion:reduce){main>*{animation:fade 200ms ease both}@keyframes fade{from{opacity:0}}}</style>
+</head>
+<body>
+<main>
+<div class="cloth" aria-hidden="true"><i></i><i></i></div>
+<h1 style="--i:1">Easel Privacy Policy</h1>
+<p style="--i:2">Updated 22 December 2026</p>
+<h2 style="--i:3">The Short Version</h2>
+<p style="--i:4">Your photos and videos stay on your device. Easel has no ads, no analytics and no tracking.</p>
+<h2 style="--i:5">Your Photos And Videos</h2>
+<p style="--i:6">Easel reads only what you choose to place in the frame, works on it on your device, and saves or shares it only when you ask. It is never uploaded to us.</p>
+<h2 style="--i:7">Your Account</h2>
+<p style="--i:8">You don’t need one to use Easel. If you make one, we store your email address, your password in scrambled (hashed) form, and your name if you add it. We use them only to sign you in and greet you.</p>
+<h2 style="--i:9">Who Stores It</h2>
+<p style="--i:10">Accounts are held by Supabase, our hosting provider, on servers in Mumbai, India. Supabase keeps standard technical logs, such as IP addresses, to run and protect the service. We don’t sell or share your details with anyone else.</p>
+<h2 style="--i:10">Deleting Your Account</h2>
+<p style="--i:10">Open the menu, tap Account, then Delete Account. Your account, email and name are removed. Copies in backups and logs expire on our provider’s usual schedule.</p>
+<h2 style="--i:10">Children</h2>
+<p style="--i:10">Easel is not aimed at children under 13, and we don’t knowingly collect their details.</p>
+<h2 style="--i:10">Questions</h2>
+<p style="--i:10">Reach Ruchit Shah through ruchit.me. If this policy changes, the date above changes with it.</p>
+<footer style="--i:11"><p><a href="support.html">Support</a></p><p style="margin:0">Created by Ruchit Shah (<a href="https://ruchit.me">ruchit.me</a>)</p></footer>
+</main>
+<script>// the cloth from the app: 32 frames in an 8 x 4 sheet, one ripple every 3.5s, each frame fading into the next
+(function(){var a=document.querySelectorAll('.cloth i');if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+function at(e,n){e.style.backgroundPosition=(n%8)/7*100+'% '+Math.floor(n/8)/3*100+'%'}
+requestAnimationFrame(function t(now){var f=now/3500*32%32,i=Math.floor(f);at(a[0],i);at(a[1],(i+1)%32);a[1].style.opacity=f-i;requestAnimationFrame(t)})})();</script>
+</body>
+</html>
